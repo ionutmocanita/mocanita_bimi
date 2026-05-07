@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svg baseProfile="tiny-ps" version="1.2" viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+  <title>bimi-svg-tiny-12-ps</title>
+  <path d="M25 22 L65 8 L105 22 V62&#xD;&#xA;           C105 78 83 92 65 100&#xD;&#xA;           C47 92 25 78 25 62 Z" fill="#7a1f2b"/>
+  <path d="M31 26 L65 14 L99 26 V60&#xD;&#xA;           C99 74 81 88 65 96&#xD;&#xA;           C49 88 31 74 31 60 Z" fill="#ffffff"/>
+  <path d="M47 60 V34 H53&#xD;&#xA;           L65 50 L77 34 H83&#xD;&#xA;           V60 H77 V44&#xD;&#xA;           L65 58 L53 44 V60 Z" fill="#7a1f2b"/>
+  <rect x="35" y="104" width="60" height="2" fill="#7a1f2b"/>
+  <g fill="#7a1f2b" transform="translate(5 112) scale(0.7)">
+    <path d="M0 0 V14 H3 V6 L7 12 L11 6 V14 H14 V0 H11 L7 7 L3 0 Z"/>
+    <path d="M18 0 H30 V14 H18 Z M21 3 V11 H27 V3 Z"/>
+    <path d="M34 0 H46 V3 H37 V11 H46 V14 H34 Z"/>
+    <path d="M50 14 V0 H62 V14 H59 V9 H53 V14 Z M53 6 H59 V3 H53 Z"/>
+    <path d="M66 14 V0 H69 L76 9 V0 H79 V14 H76 L69 4 V14 Z"/>
+    <path d="M83 0 H86 V14 H83 Z"/>
+    <path d="M90 0 H104 V3 H98 V14 H96 V3 H90 Z"/>
+    <path d="M108 14 V0 H120 V14 H117 V9 H111 V14 Z M111 6 H117 V3 H111 Z"/>
+    <path d="M131 0 H145 V3 H134 V6 H144 V9 H134 V11 H145 V14 H131 Z"/>
+    <path d="M149 0 V10 C149 12 151 14 154 14&#xD;&#xA;             H160 C163 14 165 12 165 10&#xD;&#xA;             V0 H162 V10 H152 V0 Z"/>
+    <rect x="124" y="11" width="3" height="3"/>
+  </g>
+</svg>
